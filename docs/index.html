@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Kalan · 100 Sipariş Geldi. Hangileri Gerçekten Kâr Getirdi?</title>
+<meta name="description" content="Artelio Dijital için kurgusal bir Shopify mağazasında 100 siparişin maliyetlerini, iadelerini ve kampanya katkısını inceleyin.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kalan · 100 sipariş geldi. Hangileri gerçekten kâr getirdi?">
+<meta property="og:description" content="20 saniyelik film ve 100 kurgusal sipariş. Bir fiş seçin, iadeleri ve kampanya maliyetlerini inceleyin.">
+<meta property="og:image" content="https://maydalabs.github.io/kalan/media/kapak.jpg">
+<meta property="og:image:alt" content="Kalan örneğinde sipariş fişi ve kâr sorusu">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://maydalabs.github.io/kalan/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230a3229'/%3E%3Cpath d='M5 8h7v24H5zM14 20 25 8h10L24 20l11 12H25Z' fill='%23c1f871'/%3E%3C/svg%3E">
+<style>@font-face{font-family:Manrope;src:url(media/manrope-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1EFF,U+20BA}
+@font-face{font-family:Manrope;src:url(media/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-207F,U+20AC,U+2190-219F,U+2212}
+:root{--paper:#f8f7ef;--ink:#0a3229;--green:#094537;--gray:#47645b;--line:#cbd2c8;--lime:#c1f871;--salmon:#ff8163;--loss:#a83721;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Manrope,Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+h1,h2,h3,figure,p,dl,dd{margin:0}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,a,summary,input,select{touch-action:manipulation}
+button,summary,select{cursor:pointer}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:transparent;padding:0;font-weight:750;line-height:1.35}
+button:disabled{cursor:default;opacity:.58}
+:focus-visible{outline:3px solid #007ab8;outline-offset:4px}
+.board :focus-visible{outline-color:white}
+svg{vertical-align:middle;flex-shrink:0}
+.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;padding:14px 22px;background:white;z-index:20}
+.wrap{width:min(1176px,90%);margin-inline:auto}
+header,nav,.word,.between,.soft,.jump,.mini,.mapend,.filters,.papercontrols,.rankintro,.toggle,.tip,.resetline,.download{display:flex;align-items:center}
+header{height:82px;border-bottom:1px solid var(--line);gap:22px}
+header a,.jump{text-decoration:none;font-weight:750}
+.word{font-size:30px;font-weight:800;letter-spacing:-.07em;gap:9px;line-height:1}
+.word svg{width:33px;height:33px}
+.credit{padding-left:20px;border-left:1px solid #bfccc2;letter-spacing:-.03em;color:var(--gray);font-size:14px;font-weight:650}
+nav{margin-left:auto;gap:27px;font-size:14px}
+nav a:hover,#clear:hover,.fine a:hover,.chartrow:hover .campaign b{text-decoration:underline}
+.soft{padding:11px 18px;border:1px solid #8fa39b;border-radius:100px;font-size:13px;gap:9px}
+.soft:hover{background:var(--ink);color:white}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:4%;align-items:center;padding-block:55px 54px}
+.pitch{min-width:0}
+.eyebrow,.mini,.version,.mono{font:600 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.eyebrow{color:#37584b;display:flex;align-items:center;gap:10px;margin-bottom:19px}
+.spark{display:inline-block;width:28px;height:10px;background:repeating-linear-gradient(117deg,transparent 0 3px,var(--green) 3px 5px,transparent 5px 6px)}
+.eyebrow span:nth-child(2){color:#8d9c90}
+h1,h2,h3,.total b,.rtotal b,.effects b{letter-spacing:-.058em;font-weight:800}
+h1{font-size:clamp(37px,4.24vw,56px);line-height:1.06}
+em{font-family:var(--serif);font-weight:400;letter-spacing:-.055em}
+h1 em{font-size:1.18em;line-height:1;color:#206c4c}
+.pitch>p:not(.eyebrow){font-size:clamp(15px,1.4vw,17px);letter-spacing:-.017em;max-width:440px;color:#35564d;line-height:1.6;margin:18px 0 22px}
+.jump{background:var(--ink);color:white;border-radius:99px;padding:13px 19px 13px 22px;font-size:15px;gap:21px;width:fit-content;transition:background .2s}
+.jump .i{color:var(--lime);width:21px;height:21px}
+.jump:hover{background:#145741}
+figure{min-width:0}
+.screen{position:relative;overflow:hidden;border-radius:23px;background:var(--ink);isolation:isolate;box-shadow:0 12px 28px -22px #072b2399}
+video{width:100%;height:auto;aspect-ratio:16/9;display:block}
+#play{position:absolute;inset:0;display:grid;place-items:end end;padding:3%;z-index:2}
+#play span{background:var(--paper);border-radius:50%;display:grid;place-items:center;width:clamp(44px,4.5vw,61px);aspect-ratio:1;box-shadow:0 3px 16px #051b2455;transition:transform .18s}
+#play:focus-visible{outline-offset:-5px}
+#play:hover span{transform:scale(1.08)}
+#play svg{width:40%}
+#filmerror{padding:16px;position:absolute;bottom:0;background:white}
+figcaption,.fine,.chartFoot,footer{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--gray);font-size:13px}
+figcaption{margin:12px 4px 0}
+figcaption b{font-weight:750;color:var(--ink)}
+figcaption span{font-family:var(--mono);font-size:12px}
+.board{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:7%;background:#082f28;border-radius:28px;align-items:center;padding:clamp(26px,4vw,54px);color:#fcfff7}
+.board:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 68%,#105b45 0,transparent 44%),radial-gradient(circle at 10% 10%,#094537,transparent 49%);pointer-events:none}
+.board:after{content:"";position:absolute;inset:-15% -14% -20% 50%;background:repeating-radial-gradient(ellipse closest-side at center,transparent 0 26px,#d6ffb115 26px 27px);pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 60%)}
+.map,.paperwrap{position:relative;z-index:1;min-width:0}
+.between,.mapend,.papercontrols,.rankintro,.tip,.resetline,.download{justify-content:space-between;gap:12px}
+.mini{gap:11px;line-height:1.2}
+.mini span{border:1px solid #759389;border-radius:6px;font-size:13px;font-weight:600;padding:5px 7px;letter-spacing:0}
+.map .mini{color:var(--lime)}
+.map .mini span{border-color:#81aa77}
+.version{font-size:10px;color:#d8ebe4;background:#ffffff0e;padding:7px 10px;border-radius:5px;letter-spacing:.045em}
+.version.changed{background:var(--lime);color:var(--ink)}
+h2{font-size:clamp(34px,3.7vw,48px);line-height:1.08}
+.map h2{margin:22px 0 9px}
+.map h2 strong,.map h2 span{font-weight:800;color:var(--lime)}
+.guide{font-size:15px;color:#c9ddd5}
+.filters{margin:23px 0 19px;gap:8px;flex-wrap:wrap}
+.filters button{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:22px;border:1px solid #517464;color:#f7fff9;font-size:13px}
+.filters button[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.filters button:hover{border-color:white}
+.dot{width:9px;height:9px;border-radius:3px;border:1px solid #0002;display:inline-block;background:var(--dot)}
+.plus{--dot:var(--lime)}
+.minus{--dot:var(--salmon)}
+.even{--dot:#ffdc83}
+#tiles{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.52vw,7px)}
+#tiles button{position:relative;display:grid;place-items:center;min-width:0;width:100%;aspect-ratio:1;border-radius:19%;font:700 clamp(12px,1.2vw,18px)/1 var(--mono);color:#073d31;background:var(--dot);transition:transform .15s,background .2s}
+#tiles button.minus{color:#572315}
+#tiles button:disabled{background-color:#426457;color:#6d9284;opacity:.6}
+#tiles button:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 2px 0 white}
+#tiles button[aria-pressed=true]{box-shadow:0 0 0 2px #053025,0 0 0 4px white;z-index:1}
+#tiles button:focus-visible{outline:2px dashed white;outline-offset:4px}
+#tiles svg{width:68%;height:68%;stroke-width:2.7}
+.mapend{margin:16px 0 20px;font-size:13px;color:#d9ece3}
+.mapend span,.mapend button{display:flex;align-items:center;gap:6px}
+.mapend span svg{color:var(--salmon)}
+.mapend button{padding:5px 0 5px 10px;color:white}
+.mapend button:hover,.papercontrols button:hover{color:var(--lime)}
+.totals{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;border-top:1px solid #ffffff38;padding-top:22px}
+.total{display:grid;gap:3px;font-size:13px;color:#c1dbd0}
+.total b{color:#fff;font-size:clamp(20px,1.9vw,26px);line-height:1.28;letter-spacing:-.045em;white-space:nowrap}
+.paperwrap{filter:drop-shadow(0 18px 22px #031e1a4a)}
+.paper{background:linear-gradient(97deg,#faf8ec,#fffef6 36%,#f9f7ea);color:var(--ink);position:relative;isolation:isolate;padding:27px clamp(19px,2.1vw,31px) 24px;mask:linear-gradient(#000 0 0) center/calc(100% + 1px) calc(100% - 12px) no-repeat,conic-gradient(from 135deg at 50% 0,#000 90deg,transparent 0) top left/13px 7px repeat-x,conic-gradient(from -45deg at 50% 100%,#000 90deg,transparent 0) bottom left/13px 7px repeat-x;font-size:14px;line-height:1.45}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px dashed #8b9b90;padding-bottom:11px}
+.rhead b{font-size:25px;letter-spacing:-.06em;font-weight:800}
+.rhead span{border:1px solid currentColor;border-radius:4px;font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:5px 8px;transform:rotate(-4deg);color:#086043}
+.rhead span.back{color:var(--loss)}
+.rdesc{padding:11px 0 10px;border-bottom:1px dashed #8b9b90;display:grid;gap:4px}
+.rdesc b{font-weight:800}
+.rdesc p{font-size:13px;color:#466255}
+.paper dl{margin:12px 0}
+.row,.rtotal{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.row{margin:5px 0}
+.row dd,.rtotal b{white-space:nowrap}
+.row dd{font:500 14px/1.4 var(--mono);letter-spacing:-.045em}
+.row.base{font-weight:800;margin:7px 0 9px;border-top:1px solid #ccd3c7;padding-top:7px}
+.row.base dd{font-weight:700}
+.rtotal{background:var(--dot);margin:10px -6px;padding:5px 7px;border-radius:3px;font-weight:800}
+.rtotal b{font-size:23px;letter-spacing:-.055em}
+.barcode{width:100%;height:20px;display:block;margin-top:14px}
+.papercontrols{font:500 12px var(--mono);color:#d4e7de;max-width:240px;margin:8px auto -5px}
+.papercontrols button{padding:6px 11px;color:white}
+.papercontrols svg{width:23px;height:23px}
+#prev svg{transform:rotate(180deg)}
+.fine{font-size:13px;margin:14px 2px;gap:22px}
+.fine a{white-space:nowrap;color:var(--ink);font-weight:750}
+.ranking{padding:72px 0 58px}
+.rankintro{margin:22px 0 15px}
+.rankintro h2 em{font-size:1.09em}
+.toggle{border-radius:50px;background:#e4e9dc;flex-shrink:0;padding:4px;gap:4px}
+.toggle button{font-size:14px;padding:10px 21px;border-radius:90px}
+.toggle button[aria-pressed=true]{background:var(--ink);color:white}
+#insight{font-size:17px;line-height:1.6;max-width:830px;color:#35584e}
+.chart{margin:28px 0 12px;border-bottom:1px solid #b9c9bd}
+.charthead,.chartrow{display:grid;width:100%;grid-template-columns:1.29fr .43fr .44fr minmax(90px,1.42fr) 1fr 1fr 1fr;align-items:center;gap:10px;text-align:right}
+.charthead{font-size:13px;color:var(--gray);padding-bottom:10px}
+.charthead span:first-child{text-align:left}
+.chartrow{padding:19px 0;border-top:1px solid var(--line);font-size:clamp(14px,1.28vw,17px);font-weight:650;line-height:1.35}
+.chartrow:hover{background:#edf0e5}
+.campaign{display:flex;gap:10px;align-items:center;text-align:left}
+.campaign b{letter-spacing:-.03em}
+.campaign small{font:600 12px/1 var(--mono);color:var(--gray)}
+.track{height:12px;position:relative;background:#e2e8da;border-radius:4px;margin-left:12px}
+.track i{height:100%;position:absolute;top:0;background:#438262;border-radius:3px;animation:scale .28s both;transform-origin:left}
+.track.deficit i{background:#ef6a49;transform-origin:right}
+.track mark{position:absolute;top:-4px;height:20px;width:1px;background:#90a393}
+.chartrow:first-of-type i{background:#146346}
+.negative{color:var(--loss)}
+.chartrow [data-active=true]{font-weight:800;letter-spacing:-.025em}
+.chartrow .stat:before{display:none;content:attr(data-key)}
+@keyframes scale{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tip{margin-top:26px;border-left:4px solid #6b9961;background:#e8efdb;padding:22px 25px;gap:26px;border-radius:0 12px 12px 0}
+.tip p{font-size:15px;line-height:1.65;margin-top:5px;max-width:760px}
+.tip strong{font-weight:800}
+.tip button,.simtext button,.resetline button,#clear{display:flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.tip button svg,.simtext button svg{transition:transform .15s}
+.tip button:hover svg,.simtext button:hover svg{transform:translateX(3px)}
+.sim{display:grid;grid-template-columns:1fr 1.18fr;gap:6%;align-items:center;background:#f0eddf;border:1px solid #e0dfd1;border-radius:25px;padding:clamp(24px,4vw,48px)}
+.sim h2{font-size:clamp(30px,3vw,40px);margin:21px 0 16px}
+.simtext p{color:#39544b;line-height:1.6}
+.simtext button{margin-top:19px}
+.sliderbox{min-width:0;background:#fffef8;border:1px solid #d5dbcf;border-radius:18px;padding:clamp(19px,2.1vw,32px)}
+.sliderbox label{font-size:14px;font-weight:750;line-height:1.45}
+output{font-weight:800;letter-spacing:-.06em;font-size:26px;white-space:nowrap}
+#budget{appearance:none;width:100%;margin:19px 0 9px;height:9px;border-radius:10px;background:linear-gradient(to right,var(--ink) var(--at,58.29%),#d5ddcf var(--at,58.29%));cursor:pointer}
+#budget::-webkit-slider-thumb{appearance:none;width:24px;height:24px;border-radius:50%;background:var(--lime);border:3px solid var(--ink)}
+#budget::-moz-range-thumb{width:19px;height:19px;border-radius:50%;background:var(--lime);border:3px solid var(--ink)}
+.ends{display:flex;justify-content:space-between;align-items:center;font:500 11px var(--mono);color:var(--gray);position:relative}
+#breakpoint{position:absolute;left:41.14%;transform:translateX(-50%);color:var(--ink);padding:7px 2px;font:750 12px var(--sans);text-decoration:underline;text-underline-offset:3px}
+.effects{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:27px 0 16px;padding:17px 0;border-block:1px dashed #bdc9c0}
+.effects div{font-size:13px}
+.effects b{display:block;font-size:clamp(22px,2vw,27px);line-height:1.3;margin-top:5px}
+.resetline p{max-width:337px;font-size:13px;color:var(--gray);line-height:1.55}
+.details{margin-block:48px}
+details{border-block-start:1px solid var(--line);padding:21px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:800;font-size:18px;letter-spacing:-.035em;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:400 26px var(--mono)}
+details[open] summary:after{content:"−"}
+details p{font-size:15px;line-height:1.72;max-width:800px;margin:12px 0;color:#365449}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin:24px 0 12px}
+.methods h3{font-size:17px;letter-spacing:-.03em}
+.methodend{background:#e9edde;border-radius:10px;padding:15px 20px;font-size:14px}
+footer{margin-bottom:32px;flex-wrap:wrap}
+footer b{color:var(--ink)}
+dialog{color:var(--ink);background:var(--paper);width:min(95%,835px);max-height:92vh;max-height:92dvh;overflow:auto;border:0;border-radius:20px;padding:clamp(16px,3vw,32px);box-shadow:0 24px 80px #0316113d}
+dialog::backdrop{background:#061711aa;backdrop-filter:blur(3px)}
+dialog h2{font-size:30px}
+#close{width:34px;height:34px;background:#e1e8db;border-radius:50%}
+.controls{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:10px;margin:19px 0 12px}
+.controls>*{min-width:0;width:100%;padding:11px 9px;border:1px solid #bcc8bb;border-radius:8px;font:500 14px var(--sans);background:white}
+#subset,.download span{font-size:13px;color:var(--gray)}
+.drawerbar{margin-block:14px}
+#clear{font-size:12px;text-decoration:underline;text-underline-offset:2px}
+.listwrap{max-height:48vh;max-height:48dvh;overflow:auto;overscroll-behavior:contain}
+.columns,.orderrow{display:grid;align-items:center;grid-template-columns:1.25fr 1fr .88fr .88fr;width:100%;gap:8px;padding:11px 10px;text-align:right}
+.columns{background:#e1e9db;font-size:13px;font-weight:750;position:sticky;top:0}
+.columns button{text-align:right}
+.orderrow{font-size:14px;border-bottom:1px solid var(--line);padding-block:12px}
+.orderrow:hover{background:#ebefe3}
+.orderrow small{display:block;font-size:12px;color:var(--gray);font-weight:550;margin-top:2px}
+.orderrow span:nth-child(-n+2),.columns span:nth-child(-n+2){text-align:left}
+.orderrow:focus-visible{outline-offset:-3px}
+.empty{padding:30px 6px}
+.download{margin-top:20px}
+.download .soft{flex-shrink:0}
+.download button span{color:inherit}
+@media(max-width:1050px){
+ .board{grid-template-columns:1fr 36%;gap:5%;padding:32px}.paper{padding-inline:19px;font-size:13px}
+ .total b{font-size:19px}.total{font-size:12px}.totals{gap:6px}
+ .charthead,.chartrow{grid-template-columns:1.36fr .52fr .48fr .95fr 1fr 1fr 1fr;gap:6px}.campaign{gap:6px}
+ .hero{padding-block:42px}.filters button{padding:8px 10px;gap:5px}
+}
+@media(max-width:920px){
+ header{gap:16px;height:70px}.credit{display:none}
+ .hero{grid-template-columns:.95fr 1fr}.pitch>p:not(.eyebrow){font-size:15px}
+ h1{font-size:3.94vw}.eyebrow{font-size:11px}
+ .board{grid-template-columns:1fr 42%;gap:5%;padding:28px}
+ #tiles{grid-template-columns:repeat(10,1fr);gap:6px}#tiles button{font-size:15px}
+ .map h2{font-size:33px}.map .mini{font-size:10px}.filters{margin:15px 0}.mapend{margin-block:9px 14px}
+ .version{font-size:9px}
+ .totals{padding-top:16px;grid-template-columns:1fr 1fr}.total:nth-child(3){display:none}
+ .charthead span:nth-child(4),.track{display:none}.charthead,.chartrow{grid-template-columns:1.4fr .56fr .5fr 1fr 1fr 1fr}
+ .sim{grid-template-columns:1fr;gap:24px}.simtext p{max-width:650px}
+ .methods{grid-template-columns:1fr;gap:12px}.methods p{margin:6px 0}
+}
+@media(max-width:740px){
+ .wrap{width:min(90%,575px)}
+ header{height:68px}.word{font-size:26px;gap:7px}.word svg{width:27px;height:27px}nav{display:none}.credit{display:block;font-size:12px;padding-left:12px}header .soft{margin-left:auto;font-size:12px;padding:9px 11px;gap:5px}
+ .hero{padding-block:35px 27px;grid-template-columns:auto;gap:27px}.eyebrow{margin-bottom:15px}h1{font-size:clamp(30px,8.8vw,51px)}.pitch>p:not(.eyebrow){margin:13px 0 18px;max-width:475px}.jump{padding:11px 17px;font-size:14px;gap:13px}
+ figcaption{font-size:12px;margin:10px 0 0}figcaption span{font-size:11px}.screen{border-radius:14px}
+ .board{display:flex;flex-direction:column;gap:24px;align-items:stretch;padding:24px clamp(15px,5vw,32px);border-radius:20px}
+ .board:after{inset:37% -80% -30% -80%;mask-image:linear-gradient(transparent,#000 40%)}
+ .paperwrap{width:min(100%,388px);align-self:center}.paper{font-size:14px;padding-inline:22px}.map h2{font-size:clamp(29px,7.2vw,38px);margin-top:18px}.mini{font-size:11px}.map .mini{gap:7px}.guide{font-size:14px}
+ .filters{gap:6px}.filters button{font-size:12px;padding:8px 9px}.filters .dot{width:7px;height:7px}
+ .total b{font-size:clamp(19px,4.9vw,24px)}.mapend{font-size:12px}.fine{flex-wrap:wrap;gap:6px;margin:13px 0}
+ .ranking{padding:43px 0 28px}.rankintro{align-items:start;flex-direction:column;gap:16px;margin:16px 0}
+ .rankintro h2{font-size:clamp(31px,7vw,38px)}#insight{font-size:15px}
+ .chart{margin:18px 0 12px}.charthead{display:none}.chartrow{grid-template-columns:1fr 1fr 1fr;gap:10px 5px;align-items:baseline;padding:17px 0;text-align:left}
+ .campaign{grid-column:1/3;font-size:16px}.chartrow .stat:nth-child(2){grid-column:3;grid-row:1;text-align:right;font-size:12px}.chartrow .stat:nth-child(2):after{content:" sipariş"}.chartrow .stat:nth-child(3){grid-column:3;grid-row:2;text-align:right;font-size:12px}.chartrow .stat:nth-child(3):after{content:" iade"}
+ .track{display:block;margin-left:0;grid-column:1/3;grid-row:2;height:9px;align-self:center}
+ .chartrow .stat:nth-child(n+5):before{display:block;margin-bottom:4px;font-size:12px;font-weight:600;color:var(--gray)}.chartrow .stat:nth-child(n+5){white-space:nowrap;font-size:clamp(12px,3.55vw,16px)}
+ .chartFoot{flex-wrap:wrap;font-size:12px;gap:5px}.tip{align-items:start;flex-direction:column;padding:18px;gap:16px}
+ .sim{padding:22px 16px;border-radius:18px}.sim h2{font-size:29px}.simtext p{font-size:15px}.sliderbox{padding:17px 14px}.sliderbox output{font-size:23px}.effects b{font-size:21px}.resetline p{font-size:12px}.resetline{align-items:start}
+ .details{margin-block:30px}summary{font-size:16px}.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}
+ .columns,.orderrow{padding:10px 4px;grid-template-columns:1fr .85fr 1fr 1.1fr;font-size:12px;gap:4px}.orderrow small{font-size:11px}.drawerbar{align-items:start}.download{gap:5px}.download span{font-size:11px}.download button{padding:9px 11px}
+}
+@media(max-width:500px){.credit{display:none}#tiles{gap:5px}.map .mini{letter-spacing:.02em}.mapend{margin-top:12px}.filters button{font-size:11px}.paper{font-size:13px}.rhead b{font-size:23px}.mini span{padding:4px 5px}.rdesc p{font-size:12px}.sim .sliderbox{margin-inline:-7px}.listwrap{max-height:43dvh}}
+@media(max-width:375px){.version{letter-spacing:0;font-size:8px;padding:6px}.board{padding-inline:14px}.mapend{font-size:11px}#tiles{gap:4px}.paper{padding-inline:15px}.row dd{font-size:12px}.effects b{font-size:18px}.effects div{font-size:11px}.sliderbox label{font-size:12px}.total b{font-size:17px}.toggle button{padding:9px 16px}figcaption{font-size:11px}figcaption span{font-size:10px}.chartrow .stat:nth-child(n+5){font-size:11px}.columns,.orderrow{font-size:10px}.orderrow small{font-size:10px}.filters button{padding-inline:7px}.resetline{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+.double{font-size:12px;margin-top:12px;color:var(--gray);line-height:1.4}.paper:focus{outline:none}.export:disabled{opacity:.45;cursor:default}.chartrow .stat{white-space:nowrap}.paperwrap{scroll-margin-block:20px}.paper{scroll-margin-block:20px}
+@media(min-width:360px) and (max-width:500px){header{gap:10px}.credit{display:block;font-size:11px;padding-left:10px}header .soft{white-space:nowrap}}
+@media(max-width:500px){.orderrow span:nth-child(2){overflow-wrap:anywhere}.orderrow span:nth-child(n+3){white-space:nowrap;letter-spacing:-.04em}}
+</style>
+</head>
+<body>
+<a class="skip" href="#deney">Siparişlere geç</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="icon-logo" viewBox="0 0 40 40"><path d="M1 4h9v32H1zM13 20 27 4h13L26 20l14 16H27Z" fill="currentColor"/></symbol>
+ <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+ <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+ <symbol id="icon-export" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+ <symbol id="icon-ret" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H9M9 4 4 9l5 5"/></symbol>
+ <symbol id="icon-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="icon-list" viewBox="0 0 24 24"><path d="M4 6h2m4 0h10M4 12h2m4 0h10M4 18h2m4 0h10"/></symbol>
+</defs></svg>
+<header class="wrap">
+ <a href="#basla" class="word"><svg aria-hidden="true"><use href="#icon-logo"/></svg>Kalan</a>
+ <span class="credit">Artelio Dijital için</span>
+ <nav aria-label="Sayfa"><a href="#deney">Siparişler</a><a href="#kanallar">Kampanyalar</a><a href="#hesap" id="how">Hesaplama</a></nav>
+ <button class="export soft"><svg class="i"><use href="#icon-export"/></svg>CSV indir</button>
+</header>
+<main id="basla">
+ <section class="wrap hero">
+  <div class="pitch">
+   <p class="eyebrow"><span class="spark"></span>Shopify <span>/</span> Kurgusal mağaza</p>
+   <h1>100 sipariş geldi.<br>Hangileri gerçekten<br><em>kâr getirdi?</em></h1>
+   <p>En çok satış getiren kampanya, masrafları karşılayabildi mi? Dört kampanyayı sipariş sipariş inceleyin.</p>
+   <a class="jump" href="#deney">Siparişleri incele <svg class="i"><use href="#icon-down"/></svg></a>
+  </div>
+  <figure>
+   <div class="screen">
+    <video id="film" preload="none" playsinline width="1920" height="1080" poster="media/kapak.jpg" src="media/film.mp4" aria-label="Kalan, 20 saniyelik sessiz film" aria-describedby="transcript"><track kind="subtitles" srclang="tr" label="Türkçe" src="media/film.vtt" /></video>
+    <button id="play" aria-label="Filmi oynat"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4q0-2 2-1l14 8q2 1 0 2L8 21q-2 1-2-1Z" fill="currentColor"/></svg></span></button>
+    <p id="filmerror" hidden>Film bu tarayıcıda açılamadı. <a href="#deney">Siparişleri incele</a></p>
+   </div>
+   <figcaption><b>Bir siparişin anatomisi</b><span>00:20 &nbsp; / &nbsp; Sessiz film</span></figcaption>
+   <p id="transcript" class="sr">1042 numaralı siparişte satış 1.200 TL. Ürün 780, kargo ve paket 90, ödeme ücreti 36, reklam payı 354 TL. Katkı eksi 60 TL. İlk senaryoda 68 sipariş artıda, 32 sipariş ekside.</p>
+  </figure>
+ </section>
+ <section id="deney" class="wrap" aria-labelledby="mapTitle">
+  <div class="board">
+   <div class="map">
+    <div class="between"><div class="mini"><span>01</span> Sipariş haritası</div><span id="version" class="version">İlk senaryo</span></div>
+    <h2 id="mapTitle"><strong id="pos">68</strong> sipariş artıda<span>.</span></h2>
+    <p class="guide">Her kare bir sipariş. Fişini görmek için bir kare seçin.</p>
+    <div class="filters" role="group" aria-label="Siparişleri vurgula" id="filter"></div>
+    <div id="tiles" role="group" aria-label="100 sipariş. Seçmek için ok tuşlarını da kullanabilirsiniz."></div>
+    <div class="mapend"><span><svg class="i"><use href="#icon-ret"/></svg> İade <b id="returns">16</b></span><button id="listBtn"><svg class="i"><use href="#icon-list"/></svg>Tüm siparişler</button></div>
+    <div class="totals" id="totals"></div>
+   </div>
+   <div class="paperwrap">
+    <article class="paper" id="receipt" aria-label="Seçilen siparişin fişi"></article>
+    <div class="papercontrols"><button id="prev" aria-label="Önceki sipariş"><svg class="i"><use href="#icon-arrow"/></svg></button><span id="position"></span><button id="next" aria-label="Sonraki sipariş"><svg class="i"><use href="#icon-arrow"/></svg></button></div>
+   </div>
+  </div>
+  <div class="fine"><span>Katkı, kampanya gideri düşüldükten sonra sabit giderleri karşılamak için kalan tutardır. Tüm tutarlar KDV hariçtir.</span><a href="#hesap" id="formula">Formülü gör ↓</a></div>
+ </section>
+ <section class="wrap ranking" id="kanallar" aria-labelledby="rankTitle">
+   <div class="mini"><span>02</span> Kampanya karşılaştırması</div>
+   <div class="rankintro"><h2 id="rankTitle">Bütçeyi nereye <em>ayırırdınız?</em></h2>
+    <div class="toggle" id="metric" role="group" aria-label="Kampanyaları sırala"><button data-sort="rev" aria-pressed="true">Net satış</button><button data-sort="total" aria-pressed="false">Katkı</button></div>
+   </div>
+   <p id="insight"></p>
+   <div class="chart" id="chart"></div>
+   <div class="chartFoot"><span>Kampanya adına dokunarak siparişleri açın.</span><span id="scale"></span></div>
+   <aside class="tip"><div><strong>Bir sonraki deneme</strong><p id="action"></p></div><button id="overlap">#1013 · Meta + ortak kodu <svg class="i"><use href="#icon-arrow"/></svg></button></aside>
+ </section>
+ <section class="wrap" id="senaryo" aria-labelledby="simTitle">
+  <div class="sim">
+   <div class="simtext">
+    <div class="mini"><span>03</span> Maliyet deneyi</div>
+    <h2 id="simTitle">Bir satışa en çok ne kadar reklam harcanabilir?</h2>
+    <p>#1042 için satıştan ürün, kargo ve ödeme giderlerini çıkarınca <b>294 TL</b> kalıyor. Reklam payı bu sınırı aşarsa sipariş eksiye düşüyor.</p>
+    <button id="see42">#1042 fişini aç <svg class="i"><use href="#icon-arrow"/></svg></button>
+   </div>
+   <div class="sliderbox">
+    <div class="between"><label for="budget">Meta · Sipariş başına reklam payı</label><output for="budget" id="current"></output></div>
+    <input type="range" id="budget" min="150" max="500" value="354" step="1">
+    <div class="ends"><span>150 TL</span><button id="breakpoint">294 TL · Başa baş</button><span>500 TL</span></div>
+    <div class="effects" id="effects"></div>
+    <div class="resetline"><p>40 Meta siparişinin reklam payı birlikte değişir. Satış adedi ve iadeler sabit kalır.</p><button id="reset"><svg class="i"><use href="#icon-reset"/></svg>Sıfırla</button></div>
+   </div>
+  </div>
+ </section>
+ <section class="wrap details">
+  <details id="hesap"><summary>Bu rakamları nasıl hesapladım?</summary>
+   <div class="methods">
+    <div><h3>Satıştan katkıya</h3><p>Liste fiyatından indirim ve tam iadeyi çıkarınca net satış kalır. Net satıştan ürün maliyeti, kargo ve paket, iade kargosu, ödeme ücreti, satış ortaklığı komisyonu ve kampanya payı düşülür.</p><p>Sonuç siparişin katkısıdır. Katkı oranı, toplam katkının net satışa bölünmesiyle hesaplanır. Kira, ekip giderleri ve vergiler kapsam dışıdır. Net şirket kârı bu tablodan çıkarılamaz.</p></div>
+    <div><h3>İade edilen ürün</h3><p>Her siparişte bir ürün var. Tam iadede ürün yeniden satılabilir durumda stoğa döner. Satış, ürün maliyeti ve varsa ortak komisyonu sıfırlanır.</p><p>Gidiş ve paket tutarı 90 TL, dönüş 65 TL. İlk tahsilatın %3’ü olan ödeme ücreti geri alınamaz. Kampanya payı da siparişte kalır.</p></div>
+    <div><h3>Hangi kanala yazdım?</h3><p>Her sipariş son tıklanan tek kanala gider. İZ12 ortak kodu kullanılan siparişlerde net satışın %12’si komisyon olur. Dört Meta siparişi bu kodu da taşıyor. İkinci bir satış kaydı açılmaz.</p><p>Meta ve Arama reklamları, üreticiye ödenen sabit ücret ve e-posta gideri, iadeler dahil kendi kanalındaki tüm siparişlere eşit dağıtılır. Tutarlar kuruşa yuvarlanır.</p></div>
+   </div>
+   <div class="methodend" id="expenses"></div>
+  </details>
+  <details><summary>Bu çalışmanın çıkış noktası neydi?</summary>
+   <p>Coin Mining Central’da satış ortaklığı ve sadakat programlarını başlattım. Shopify siparişlerinde hangi ortak kodlarının kullanıldığını raporladım. Burada o soruyu bir adım ileri taşıdım. İade ve kampanya maliyetlerinden sonra hangi siparişler hâlâ değer yaratıyor?</p>
+   <p>Bu bağımsız örneği Artelio Dijital’in e-ticaret ekibi için kurguladım. Mağaza, siparişler, maliyetler ve oranlar temsilidir. Hesaplar tarayıcınızda çalışır. Müşteri verisi veya canlı Shopify bağlantısı kullanılmaz.</p>
+  </details>
+ </section>
+</main>
+<footer class="wrap"><div><b>Mehmet Emin Mayda</b> · <a href="https://maydalabs.com/">MaydaLabs ↗</a></div><span>Artelio Dijital için bağımsız çalışma</span></footer>
+<dialog id="ledger" aria-labelledby="drawerTitle">
+ <div class="between"><h2 id="drawerTitle">Siparişler</h2><button id="close" aria-label="Kapat"><svg class="i"><use href="#icon-x"/></svg></button></div>
+ <div class="controls">
+  <input type="search" id="query" placeholder="Sipariş no, ürün, kod" aria-label="Sipariş no, ürün veya kod ara">
+  <select id="channel" aria-label="Kampanya"><option value="">Tüm kampanyalar</option></select>
+  <select id="outcome" aria-label="Katkı durumu"><option value="">Tüm sonuçlar</option><option value="plus">Artıda</option><option value="minus">Ekside</option><option value="even">Başa baş</option><option value="returned">İadeler</option></select>
+ </div>
+ <div class="between drawerbar"><p id="subset" role="status"></p><button id="clear">Filtreleri temizle</button></div>
+ <div class="listwrap"><div class="columns"><span>Sipariş</span><span>Kampanya</span><span>Net satış</span><button id="sequence">Katkı ↗</button></div><div id="list"></div></div>
+ <div class="download"><span>Fişi açmak için satırı seçin.</span><button class="export soft"><svg class="i"><use href="#icon-export"/></svg><span>CSV indir</span></button></div>
+</dialog>
+<div role="status" class="sr" id="live"></div>
+<noscript>Bu etkileşimli örnek için JavaScript’i etkinleştirin.</noscript>
+<script>(()=>{
+"use strict";
+// Kalan · independent, fictional Shopify-style data. Monetary amounts in kuruş.
+const channels = [
+  {key:"meta", label:"Meta reklamı", short:"Meta", discount:20, budget:1416000, expense:"Reklam payı"},
+  {key:"creator", label:"İçerik üreticisi", short:"Üretici", discount:15, budget:200000, expense:"Sabit iş birliği payı"},
+  {key:"search", label:"Google Arama", short:"Arama", discount:5, budget:460000, expense:"Reklam payı"},
+  {key:"email", label:"E-posta", short:"E-posta", discount:10, budget:45000, expense:"Gönderim payı"}
+];
+const catalog = {
+  A:["Rota · Sırt çantası",150000,78000],
+  B:["Kabin · Seyahat çantası",240000,110000],
+  C:["Ada · Bel çantası",95000,44000],
+  D:["Pera · Omuz çantası",200000,88000],
+  E:["Mini · Telefon çantası",65000,40500]
+};
+// Uppercase = kept, lowercase = fully returned and resalable.
+// One order has one last-click acquisition channel. A partner code is a distinct cost dimension.
+const cohorts = [
+  ["meta","AAAAAAAAAAAABBBBBBBBBDDDDDDDDDDDaabbbbdd", [13,21,27,35]],
+  ["creator","AAAABBBBBBCCCCDDDDDDEEabd",[]],
+  ["search","AAABBBBBBBCCDDDEEabd",[]],
+  ["email","AAABBBBCCDDDEab",[]]
+];
+const pct=(x,p)=>Math.floor((x*p+50)/100);
+const items=cohorts.flatMap(([channel,skus,dual])=>Array.from(skus,(letter,i)=>({
+  channel, sku:letter.toUpperCase(),returned:letter===letter.toLowerCase(),
+  partner:channel==="creator" || dual.includes(i),count:skus.length
+})));
+const orders=Array.from({length:items.length},(_,i)=>Object.freeze({
+ id:1001+i,...items[(((i-41)*37%100)+100)%100]
+}));
+const defaultShare=35400;
+function calc(o,metaShare=defaultShare){
+  if(!Number.isSafeInteger(metaShare)||metaShare<0)throw new RangeError("Invalid Meta allocation");
+  const c=channels.find(c=>c.key===o.channel);
+  const [product,list,cost]=catalog[o.sku];
+  const discount=pct(list,c.discount);
+  const paid=list-discount;
+  const refund=o.returned?paid:0, revenue=paid-refund;
+  const goods=o.returned?0:cost, outbound=9000, reverse=o.returned?6500:0;
+  const processing=pct(paid,3),commission=o.partner?pct(revenue,12):0;
+  const share=o.channel==="meta"?metaShare:c.budget/o.count;
+  const before=revenue-goods-outbound-reverse-processing-commission;
+  const contribution=before-share;
+  return {...o,product,label:c.label,expense:c.expense,code:o.partner?"İZ12":"",list,discount,paid,refund,
+    revenue,goods,outbound,reverse,processing,commission,share,before,contribution,
+    result:contribution>0?"plus":contribution<0?"minus":"even"};
+}
+function summary(rows){
+  const sum=k=>rows.reduce((n,o)=>n+o[k],0);
+  const n=rows.length, rev=sum("revenue"), total=sum("contribution");
+  return {n,rev,total,gross:sum("list"),paid:sum("paid"),refund:sum("refund"),
+    cost:sum("share"),commission:sum("commission"),
+    avg:n?Math.round(total/n):null,margin:rev?100*total/rev:null,
+    plus:rows.filter(o=>o.result==="plus").length,minus:rows.filter(o=>o.result==="minus").length,
+    even:rows.filter(o=>o.result==="even").length,returned:rows.filter(o=>o.returned).length};
+}
+function ledger(share=defaultShare){
+  const rows=orders.map(o=>calc(o,share));
+  return {rows,all:summary(rows),byChannel:channels.map(c=>({...c,...summary(rows.filter(o=>o.channel===c.key))}))};
+}
+function report(rows){
+  const values=["list","discount","paid","refund","revenue","goods","outbound","reverse","processing","commission","share","contribution"];
+  const headers="Sipariş;Kanal;Ürün;İade;Ortak kodu;Liste TL;İndirim TL;Tahsilat TL;Geri ödeme TL;Net satış TL;Ürün maliyeti TL;Kargo ve paket TL;İade kargosu TL;Ödeme ücreti TL;Ortak komisyonu TL;Kampanya payı TL;Katkı TL";
+  const line=o=>[o.id,o.label,o.product,o.returned?"Evet":"Hayır",o.code,
+    ...values.map(k=>(o[k]/100).toFixed(2).replace(".",","))].join(";");
+  return "\ufeff"+[headers,...rows.map(line)].join("\r\n")+"\r\n";
+}
+
+const el=id=>document.getElementById(id);
+const fmt=[0,1,2].map(n=>new Intl.NumberFormat("tr-TR",{minimumFractionDigits:n,maximumFractionDigits:n}));
+const money=x=>(x<0?"−":"")+fmt[x%100?2:0].format(Math.abs(x)/100)+" TL";
+const neg=x=>x<0?"negative":"";
+const announce=s=>{el("live").textContent=s};
+let data=ledger(),active=1042,filter="all",metric="rev",subset=[],ascending=null;
+const selected=()=>data.rows.find(o=>o.id===active);
+const visible=()=>data.rows.filter(o=>filter==="all"||o.result===filter);
+const desc=o=>`#${o.id}, ${o.label}${o.returned?", iade":""}, katkı ${money(o.contribution)}`;
+const groups={all:"Tümü",plus:"Artıda",minus:"Ekside",even:"Başa baş"};
+const filters=Object.keys(groups).map(key=>{
+  const btn=document.createElement("button");
+  btn.className=key;
+  btn.addEventListener("click",()=>{
+    filter=key;
+    if(!visible().some(o=>o.id===active))active=visible()[0].id;
+    paintMap();
+    announce(`${groups[key]}, ${visible().length} sipariş. ${desc(selected())}`);
+  });
+  el("filter").append(btn);
+  return btn;
+});
+const boxes=orders.map(o=>{
+  const b=document.createElement("button");
+  b.addEventListener("click",()=>choose(o.id,true));
+  el("tiles").append(b);
+  return b;
+});
+function paintMap(){
+  const a=data.all;
+  el("pos").textContent=a.plus;
+  el("returns").textContent=a.returned;
+  for(const b of filters){
+    const key=b.className,n=key==="all"?a.n:a[key];
+    b.hidden=!n;
+    b.setAttribute("aria-pressed",filter===key);
+    b.innerHTML=`${key==="all"?"":'<span class="dot"></span>'}${groups[key]} ${n}`;
+  }
+  data.rows.forEach((o,i)=>{
+    const b=boxes[i];
+    b.className=o.result;
+    b.disabled=filter!=="all"&&o.result!==filter;
+    b.title=desc(o);
+    b.setAttribute("aria-label",b.title);
+    b.innerHTML=o.returned?'<svg aria-hidden="true" class="i"><use href="#icon-ret"/></svg>':({plus:"+",minus:"−",even:"="})[o.result];
+  });
+  el("totals").innerHTML=[["Net satış",money(a.rev)],["Toplam katkı",money(a.total)],["Katkı oranı","%"+fmt[1].format(a.margin)]]
+    .map(([name,value])=>`<div class="total"><span>${name}</span><b>${value}</b></div>`).join("");
+  showReceipt();
+}
+function barcode(id){
+  let x=0,bars="",seed=id;
+  while(x<280){
+    seed=seed*37%7919;
+    const width=1+seed%4;
+    bars+=`<rect x="${x}" width="${width}" height="20"/>`;
+    x+=width+1+seed%3;
+  }
+  return `<svg class="barcode" aria-hidden="true" fill="currentColor" viewBox="0 0 280 20" preserveAspectRatio="none">${bars}</svg>`;
+}
+function showReceipt(){
+  const o=selected(),group=visible(),i=group.findIndex(v=>v.id===active);
+  boxes.forEach((b,i)=>{
+    const selected=data.rows[i].id===active;
+    b.tabIndex=selected?0:-1;
+    b.setAttribute("aria-pressed",selected);
+  });
+  const line=(name,value,css="")=>`<div class="row ${css}"><dt>${name}</dt><dd>${money(value)}</dd></div>`;
+  el("receipt").innerHTML=`<div class="rhead"><b>Fiş #${o.id}</b><span class="${o.returned?"back":""}">${o.returned?"İade":"Teslim edildi"}</span></div>
+    <div class="rdesc"><b>${o.product}</b><p>${o.label}${o.partner?" · Ortak kodu "+o.code:""}</p></div>
+    <dl>${line("Liste fiyatı",o.list)}${line("İndirim",-o.discount)}
+    ${o.returned?line("Geri ödeme",-o.refund):""}${line("Net satış",o.revenue,"base")}
+    ${line("Ürün maliyeti",-o.goods)}${line("Kargo ve paket",-o.outbound)}
+    ${o.reverse?line("İade kargosu",-o.reverse):""}${line("Ödeme ücreti",-o.processing)}
+    ${o.partner?line("Ortak komisyonu",-o.commission):""}${line(o.expense,-o.share)}</dl>
+    <div class="rtotal ${o.result}"><span>Sipariş katkısı</span><b>${money(o.contribution)}</b></div>${barcode(o.id)}
+    ${o.partner&&o.channel==="meta"?'<p class="double">Son tıklama Meta’da. İZ12 kodu '+(o.returned?"iade nedeniyle komisyon doğurmadı.":"için komisyon düşüldü. Satış yalnızca bir kez sayıldı.")+'</p>':""}`;
+  el("position").textContent=`${i+1} / ${group.length}`;
+  el("prev").disabled=el("next").disabled=group.length<2;
+}
+function choose(id,scroll=false){
+  active=id;
+  showReceipt();
+  announce(desc(selected()));
+  if(scroll)el("receipt").scrollIntoView({block:"nearest"});
+}
+function jump(id){
+  active=id;
+  filter="all";
+  paintMap();
+  const receipt=el("receipt");
+  receipt.tabIndex=-1;
+  receipt.focus({preventScroll:true});
+  receipt.scrollIntoView({block:"center"});
+  announce(desc(selected()));
+}
+function step(by){
+  const a=visible(),i=a.findIndex(o=>o.id===active);
+  choose(a[(i+by+a.length)%a.length].id);
+}
+el("prev").onclick=()=>step(-1);
+el("next").onclick=()=>step(1);
+el("overlap").onclick=()=>jump(1013);
+el("see42").onclick=()=>jump(1042);
+el("tiles").addEventListener("keydown",e=>{
+  const cols=getComputedStyle(el("tiles")).gridTemplateColumns.split(" ").length;
+  const change={ArrowRight:1,ArrowLeft:-1,ArrowDown:cols,ArrowUp:-cols}[e.key];
+  if(!change)return;
+  e.preventDefault();
+  let i=boxes.indexOf(e.target)+change;
+  while(boxes[i]?.disabled)i+=change;
+  if(boxes[i]){choose(data.rows[i].id);boxes[i].focus()}
+});
+for(const id of ["how","formula"])el(id).onclick=()=>{el("hesap").open=true};
+
+function paintChart(){
+  const channels=[...data.byChannel].sort((a,b)=>b[metric]-a[metric]);
+  const meta=data.byChannel[0],email=data.byChannel[3];
+  const leader=[...channels].sort((a,b)=>b.total-a.total)[0];
+  const max=channels[0][metric],min=Math.min(0,channels.at(-1)[metric]);
+  const width=x=>100*x/(max-min)+"%";
+  const metricName=metric==="rev"?"Net satış":"Katkı";
+  el("scale").textContent=`Çubuklar · ${metricName} (TL)`;
+  el("insight").innerHTML=`Meta, <b>${money(meta.rev)}</b> ile en çok net satışı getirdi. ${leader.key==="meta"?
+    `Bu senaryoda toplam katkıda da ilk sırada (<b>${money(meta.total)}</b>).${email.avg>meta.avg?" Sipariş başına en yüksek katkı ise e-postada.":""}`:
+    `Katkısı <b class="${neg(meta.total)}">${money(meta.total)}</b>. Toplam katkıda <b>${money(leader.total)}</b> ile ${leader.label.toLocaleLowerCase("tr-TR")} önde.`}`;
+  el("action").textContent=leader.key!=="meta"?
+    "Meta bütçesini artırmadan önce 8 iadeyi ürün bazında inceleyin. E-postada yalnızca 15 sipariş var. İzinli kitlenin rastgele seçilen bir bölümüne gönderim yapmayın. İade süresi bitince iki grubun kişi başına katkısını karşılaştırın.":
+    "Bu sonuç, daha düşük reklam harcamasıyla aynı 40 siparişi alabileceğimizi varsayıyor. Küçük bir kitlede mevcut bütçeyle düşük bütçeyi karşılaştırın. İadeler tamamlandığında toplam katkı artmış mı, kontrol edin.";
+  const head=["Kampanya","Sipariş","İade","", "Net satış","Katkı","Sipariş başı"];
+  el("chart").innerHTML=`<div class="charthead">${head.map(h=>"<span>"+h+"</span>").join("")}</div>`+channels.map((c,i)=>{
+    const value=c[metric];
+    const stat=(label,k)=>`<span class="stat ${neg(c[k])}" data-key="${label}" data-active="${metric===k}">${money(c[k])}</span>`;
+    return `<button class="chartrow" data-channel="${c.key}" aria-label="${c.label}, ${c.n} sipariş, ${c.returned} iade, net satış ${money(c.rev)}, katkı ${money(c.total)}, sipariş başı ${money(c.avg)}. Siparişleri aç.">
+      <span class="campaign"><small>0${i+1}</small><b>${c.label}</b></span>
+      <span class="stat">${c.n}</span><span class="stat">${c.returned}</span>
+      <span class="track ${value<0?"deficit":""}"><i style="left:${width(Math.min(value,0)-min)};width:${width(Math.abs(value))}"></i><mark style="left:${width(-min)}"></mark></span>
+      ${stat("Net satış","rev")}${stat("Katkı","total")}${stat("Sipariş başı","avg")}
+    </button>`;
+  }).join("");
+}
+el("metric").onclick=e=>{
+  const b=e.target.closest("[data-sort]");
+  if(!b)return;
+  metric=b.dataset.sort;
+  for(const item of el("metric").children)item.setAttribute("aria-pressed",b===item);
+  paintChart();
+  announce(el("chart").querySelector(".chartrow").getAttribute("aria-label"));
+};
+function scenario(){
+  const slide=el("budget"),share=slide.valueAsNumber*100;
+  data=ledger(share);
+  const meta=data.byChannel[0],sample=data.rows.find(o=>o.id===1042);
+  if(!visible().some(o=>o.id===active))filter="all";
+  el("version").textContent=share===defaultShare?"İlk senaryo":"Meta · "+money(share);
+  el("version").classList.toggle("changed",share!==defaultShare);
+  slide.style.setProperty("--at",100*(slide.valueAsNumber-Number(slide.min))/(slide.max-slide.min)+"%");
+  slide.setAttribute("aria-valuetext",money(share));
+  el("current").textContent=money(share);
+  el("effects").innerHTML=`<div>#1042 katkısı<b class="${neg(sample.contribution)}">${money(sample.contribution)}</b></div>
+    <div>Meta toplam katkısı<b class="${neg(meta.total)}">${money(meta.total)}</b></div>`;
+  el("expenses").innerHTML=`<b>Dağıtılan kampanya giderleri</b> · ${data.byChannel.map(c=>c.short+" "+money(c.cost)).join(" · ")}. Toplam ${money(data.all.cost)}. Ortak komisyonları ayrıca ${money(data.all.commission)}.`;
+  paintMap();paintChart();
+}
+el("budget").oninput=scenario;
+function setSpend(amount){
+  el("budget").value=amount;
+  filter="all";active=1042;
+  scenario();announce(el("effects").innerText);
+}
+el("breakpoint").onclick=()=>setSpend(294);
+el("reset").onclick=()=>setSpend(defaultShare/100);
+el("budget").onchange=()=>announce(el("effects").innerText);
+
+const drawer=el("ledger"),download=drawer.querySelector(".export");
+channels.forEach(c=>el("channel").add(new Option(c.label,c.key)));
+function normalize(s){
+  return s.toLocaleLowerCase("tr-TR").replaceAll("ı","i").normalize("NFD").replace(/\p{M}/gu,"").trim();
+}
+function listOrders(){
+  const query=normalize(el("query").value),channel=el("channel").value,status=el("outcome").value;
+  subset=data.rows.filter(o=>(!channel||channel===o.channel)&&
+    (!status||(status==="returned"?o.returned:status===o.result))&&
+    normalize(`#${o.id} ${o.product} ${o.code} ${o.label}`).includes(query));
+  if(ascending!==null)subset.sort((a,b)=>(a.contribution-b.contribution)*(ascending?1:-1));
+  el("sequence").textContent="Katkı "+(ascending===null?"↕":ascending?"↑":"↓");
+  el("sequence").setAttribute("aria-label","Katkıya göre "+(ascending?"azalan":"artan")+" sırala");
+  const s=summary(subset);
+  el("subset").textContent=`${s.n} sipariş · Katkı ${money(s.total)}`;
+  download.disabled=!s.n;
+  download.querySelector("span").textContent=`CSV indir (${s.n})`;
+  el("list").innerHTML=subset.map(o=>`<button class="orderrow" data-id="${o.id}">
+    <span><b>#${o.id}</b>${o.returned?" · İade":""}<small>${o.product}</small></span>
+    <span>${o.label}${o.code?"<small>"+o.code+"</small>":""}</span>
+    <span>${money(o.revenue)}</span><span class="${neg(o.contribution)}">${money(o.contribution)}</span></button>`).join("")||
+    '<p class="empty">Eşleşen sipariş yok. Filtreleri değiştirin veya temizleyin.</p>';
+  drawer.querySelector(".listwrap").scrollTop=0;
+}
+function resetList(key=""){
+  el("channel").value=key;
+  el("query").value=el("outcome").value="";
+  ascending=null;listOrders();
+}
+function openList(key){
+  resetList(key);drawer.showModal();
+}
+el("listBtn").onclick=()=>openList("");
+el("chart").onclick=e=>{
+  const row=e.target.closest(".chartrow");
+  if(row)openList(row.dataset.channel);
+};
+el("close").onclick=()=>drawer.close();
+el("clear").onclick=()=>resetList();
+el("query").oninput=el("channel").onchange=el("outcome").onchange=listOrders;
+el("sequence").onclick=()=>{ascending=!ascending;listOrders()};
+el("list").onclick=e=>{
+  const row=e.target.closest("[data-id]");
+  if(!row)return;
+  drawer.close();
+  jump(Number(row.dataset.id));
+};
+document.querySelectorAll(".export").forEach(btn=>btn.onclick=()=>{
+  const rows=btn===download?subset:data.rows;
+  if(!rows.length)return;
+  const blob=new Blob([report(rows)],{type:"text/csv;charset=utf-8"});
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(blob);
+  link.download=`Kalan-${rows.length}-siparis-meta-${el("budget").value}TL.csv`;
+  btn.parentElement.append(link);
+  link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),15000);
+});
+const film=el("film"),play=el("play");
+function playbackError(){
+  play.hidden=true;film.controls=false;el("filmerror").hidden=false;
+}
+play.onclick=async()=>{
+  play.hidden=true;film.controls=true;
+  try{
+    if(film.ended)film.currentTime=0;
+    await film.play();
+    film.focus({preventScroll:true});
+  }catch{playbackError()}
+};
+film.onended=()=>{
+  film.controls=false;play.hidden=false;
+  play.setAttribute("aria-label","Filmi tekrar oynat");
+};
+film.onerror=playbackError;
+el("budget").value=defaultShare/100;
+scenario();
+
+})();</script>
+</body>
+</html>
